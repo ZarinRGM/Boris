@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Борис. Он просто есть.</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <svg id="rock-cursor" viewBox="0 0 32 32" aria-hidden="true">
+    <path d="M1 1 29 13 19 18 11 29Z" fill="currentColor" stroke="white" stroke-width="2"/>
+    <g stroke="none">
+      <path d="M1 1 29 13 19 18 11 29Z" fill="currentColor"/>
+      <path d="M1 1 19 18 11 29Z" fill="black" opacity=".42"/>
+      <path d="M1 1 29 13 16 11Z" fill="white" opacity=".46"/>
+      <path d="M16 11 29 13 19 18Z" fill="black" opacity=".2"/>
+    </g>
+  </svg>
+  <header class="wrap">
+    <a class="logo" href="#top" aria-label="Борис, в начало">BORIS<sup>®</sup></a>
+    <nav aria-label="Разделы">
+      <a href="#top" aria-current="location">Обзор</a>
+      <a href="#specs">Характеристики</a>
+    </nav>
+    <button id="sound" aria-pressed="false" aria-label="Звуковые эффекты">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-8v6"/></svg>
+      <span>Звук выкл.</span>
+    </button>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <div class="intro">
+        <h1 id="name">Борис<span>.</span></h1>
+        <p class="subtitle">Он просто есть.</p>
+        <p class="description">Первый в мире камень, который не требует обновлений, зарядки и эмоциональной поддержки.</p>
+      </div>
+      <div class="stage">
+        <div class="hint" aria-hidden="true">Нажми на меня
+          <svg viewBox="0 0 90 65"><path d="M78 4Q81 47 9 54m16-14L8 54l21 6"/></svg>
+        </div>
+        <div class="shadow"></div>
+        <button id="stone" aria-label="Потрогать Бориса">
+          <span class="flight"><img src="boris.png" alt="Борис — тёмный камень с глазами и светлой полосой" draggable="false"></span>
+        </button>
+        <div id="speech" role="status"></div>
+      </div>
+      <div class="offer">
+        <p class="price">9 990 ₽ <del>14 990 ₽</del></p>
+        <button class="primary" id="buy">Забрать Бориса
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </button>
+        <p class="stock">Остался 1 экземпляр. Других таких нет.</p>
+      </div>
+    </section>
+
+    <section id="specs" aria-labelledby="features">
+      <h2 id="features">Характеристики</h2>
+      <dl>
+        <div>
+          <dt><svg viewBox="0 0 32 32"><rect x="2" y="8" width="25" height="16" rx="4"/><path d="M30 14v4M8 13v6m6-6v6m6-6v6"/></svg>Автономность</dt>
+          <dd>4,5 млрд лет.</dd>
+        </div>
+        <div>
+          <dt><svg viewBox="0 0 32 32"><circle cx="16" cy="7" r="4"/><path d="M10 11h12q2 0 3 3l3 11q.5 3-3 3H7q-3.5 0-3-3l3-11q1-3 3-3Z"/></svg>Вес</dt>
+          <dd>347 граммов уверенности.</dd>
+        </div>
+        <div>
+          <dt><svg viewBox="0 0 32 32"><path d="m8 9 16 13-8 7V3l8 7L8 23"/></svg>Bluetooth</dt>
+          <dd>Отсутствует принципиально.</dd>
+        </div>
+        <div>
+          <dt><svg viewBox="0 0 32 32"><path d="M16 2C14 6 6 13 6 19a10 10 0 0 0 20 0c0-6-8-13-10-17Zm-5 18q.5 3 4 4"/></svg>Влагозащита</dt>
+          <dd>Пережил океан.</dd>
+        </div>
+        <div>
+          <dt><svg viewBox="0 0 32 32"><rect x="2" y="7" width="28" height="6" rx="1"/><path d="M6 13v13m20-13v13M6 19h20"/></svg>Совместимость</dt>
+          <dd>Любой стол.</dd>
+        </div>
+        <div>
+          <dt><svg viewBox="0 0 32 32"><rect x="2" y="6" width="28" height="20" rx="4"/><path d="M2 13h28M8 20h5"/></svg>Подписка</dt>
+          <dd>Не требуется.</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <strong>© 2026 BORIS®</strong>
+    <p>Разработано природой. Упаковано людьми.</p>
+    <small>При производстве сайта ни один камень не пострадал.</small>
+  </footer>
+
+  <div id="achievement" role="status" hidden>Достижение разблокировано: <strong>Достал даже камень</strong></div>
+  <dialog aria-labelledby="question">
+    <button id="close" aria-label="Закрыть">×</button>
+    <img src="boris.png" alt="">
+    <h2 id="question">Вы уверены, что готовы к такой ответственности?</h2>
+    <div id="choices">
+      <button class="primary" id="yes">Да, я готов</button>
+      <button id="later">Мне нужно подумать</button>
+    </div>
+    <div id="confetti" aria-hidden="true"></div>
+  </dialog>
+</body>
+</html>
